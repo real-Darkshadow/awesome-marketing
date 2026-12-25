@@ -200,6 +200,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [9 Ways to Break Through a Website Traffic Plateau](https://databox.com/website-traffic-plateau) (⭐)
 - [There Are Four Kinds of Keyword Research; Make Sure You’re Doing the Right One(s)](https://sparktoro.com/blog/there-are-four-kinds-of-keyword-research-make-sure-youre-doing-the-right-ones/)
 - [Free Backlink Sources](https://github.com/sherotree/free-backlink-sources) - Curated list of 75+ free/freemium product launch directories and backlink sources (quality tier + DR) maintained by [@sherotree](https://github.com/sherotree). Interactive version on [UWarp](https://www.uwarp.design/launch)
+- [AI Crawlers, /llms.txt & /pricing.md Benchmark (2026)](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Open CC BY 4.0 HTTP audit dataset covering 100 brands (45 D2C, 45 B2B SaaS, 10 agencies), 15 GEO vendors, and 25 Indian D2C brands and agencies, with full write-ups on [Verpeak Research](https://verpeak.com/research)
 
 # Startups & Getting Started
 
